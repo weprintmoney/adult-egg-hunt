@@ -1,22 +1,22 @@
 {
   "title": "The Grown-Up Egg Hunt",
   "kicker": "Easter, for adults",
-  "intro": "A few years ago I threw an Easter egg hunt for grown-ups, and it was a hit. So I'm doing it again, and here's exactly how I ran it, what went in the eggs, and the 25 prize baskets people get to fight over.",
+  "intro": "A few years ago I threw an Easter egg hunt for grown-ups and everyone loved it. So I'm doing it again. Here's how I ran it, what I put in the eggs, and the 25 prize baskets everybody fights over.",
   "rules_heading": "How it works",
   "rules": [
     {"name": "Golden eggs win baskets", "text": "Regular eggs have small stuff inside. Golden eggs have a ticket, and each ticket gets you one prize basket. That's the only way to get a basket, so everyone's hunting for gold."},
     {"name": "Older folks go first", "text": "The older crowd got about a two-minute head start. It's only fair."},
     {"name": "Take a knee", "text": "If your egg has a little bottle in it, you take a knee and do the shot right there. I filled tiny 25 ml bottles myself and stuck an Easter sticker on each one. If you don't drink, don't worry, there's plenty in the other eggs for you."},
-    {"name": "Hide them hard", "text": "These are adults. Tuck eggs in places that take real looking, so they aren't all gone in the first minute. Someone on Reddit said what they loved about their mom's hunt was that she hid them \"really well so they weren't all found immediately.\""},
-    {"name": "Keep it private", "text": "Do it in a backyard or on someone's land, not a public park. Kids and parents will spot eggs and swarm, and then you've got a whole different party."},
-    {"name": "No empty eggs", "text": "Put something in every single one. As someone on Reddit put it: \"In my 50s, still love egg hunts. That said, them eggs better have something in them.\""},
+    {"name": "Hide them hard", "text": "These are adults, so don't go easy on them. Tuck eggs where you actually have to look, or they'll all be gone in the first minute."},
+    {"name": "Keep it private", "text": "Do it in a backyard or on a friend's land, not a public park. Kids and parents will spot eggs and swarm, and then you've got a whole different party."},
+    {"name": "No empty eggs", "text": "Put something in every single one. Nobody, at any age, wants to crack open an empty egg."},
     {"name": "Play some games too", "text": "I got bunny-ear headbands for everyone, plus a blow-up bunny-ear ring toss, and we did potato-sack and egg-and-spoon races."}
   ],
   "baskets_heading": "The 25 prize baskets",
   "baskets_intro": "One golden egg, one basket. The ones marked are the baskets I actually gave away last time, and the rest are ideas I've added since.",
   "baskets": {
     "grill": {"name": "Salt Block Grilling", "blurb": "For the person who's always at the grill. You cook right on a big pink salt block, and it comes with the cookbook, a wireless meat thermometer, a rub sampler, and a grill brush with no wire bristles.", "add": ""},
-    "whiskey": {"name": "Whiskey Night", "blurb": "Nice heavy glasses, a mold that makes big clear ice balls, and a scratch-and-sniff guide to figure out what you're tasting.", "add": "Grab a bottle locally. For a cheap fun add, Reddit swears by Jameson with butterscotch schnapps, which tastes like a pancake shot."},
+    "whiskey": {"name": "Whiskey Night", "blurb": "Nice heavy glasses, a mold that makes big clear ice balls, and a scratch-and-sniff guide to figure out what you're tasting.", "add": "Grab a bottle locally. For a cheap, fun extra, throw in butterscotch schnapps. Mix it with Jameson and you've got a shot that tastes like pancakes."},
     "wine": {"name": "Wine Night", "blurb": "An electric opener so nobody fights with a cork, a vacuum stopper to save what's left, stemless glasses, and a scratch-and-sniff wine guide.", "add": "Add a bottle you like."},
     "beer": {"name": "Cold One", "blurb": "Pint glasses you keep in the freezer, a good opener, and a scratch-and-sniff beer guide.", "add": "Add a six-pack from a local brewery and a gift certificate there."},
     "reader": {"name": "Book Lover", "blurb": "This year's Best American Short Stories and Best American Mystery and Suspense, a clip-on book light with a warm glow, and highlighters that don't bleed through.", "add": "Want to go big? Throw in a Kindle Paperwhite."},
@@ -24,22 +24,22 @@
     "photo": {"name": "Instant Photos", "blurb": "A little pocket printer that prints photos right off your phone, extra paper, and a tiny album to put them in. Nice to have at the hunt itself.", "add": ""},
     "fidget": {"name": "Desk Fidgets", "blurb": "For anyone who clicks pens in meetings. A Shashibo cube, an ONO roller, magnetic rings, an infinity cube, and gel that cleans the gunk out of a keyboard.", "add": ""},
     "pocket": {"name": "Pocket Tools", "blurb": "Little tools you end up using every day: a slim flashlight, a Swiss Army Classic, a tape-measure keychain, a pen that's also a multitool, and a keychain screwdriver.", "add": ""},
-    "fire": {"name": "Backyard Fire", "blurb": "A hatchet, roasting sticks that stretch out long, and fire starters. Someone on Reddit nailed it: \"A hatchet. Few people NEED a hatchet. Everyone WANTS a hatchet.\"", "add": "Add graham crackers, marshmallows, and chocolate for s'mores."},
+    "fire": {"name": "Backyard Fire", "blurb": "A hatchet, roasting sticks that stretch out long, and fire starters. Nobody needs a hatchet, but everybody wants one.", "add": "Add graham crackers, marshmallows, and chocolate for s'mores."},
     "spa": {"name": "Bath Night", "blurb": "A Lush gift set, Epsom salts, shower steamers, a tray that sits across the tub, and a sugar scrub. It all gets used up, which is the point.", "add": ""},
     "cozy": {"name": "Cozy Night In", "blurb": "A really soft blanket, cloud socks, hand warmers you recharge, bunny slippers, and a lamp that melts a candle from the top so there's no flame.", "add": ""},
     "date": {"name": "Date Night", "blurb": "A candle that melts into massage oil, The Adventure Challenge couples book, the We're Not Really Strangers card game, and some good chocolate.", "add": ""},
-    "lotto": {"name": "Lotto Tree", "blurb": "A little tree hung with scratch-offs, plus a scratcher tool. Scratch-offs were one of the biggest hits at my hunt, and on Reddit they come up more than anything else.", "add": "Get the tickets at a gas station."},
-    "movie": {"name": "Movie Night", "blurb": "A sampler of popcorn kernels, popcorn seasonings, popcorn bowls, and the boxes of candy you'd get at the theater. Someone on Reddit said people \"went to WAR\" over a bag of those candy boxes.", "add": "Add a movie theater gift card."},
+    "lotto": {"name": "Lotto Tree", "blurb": "A little tree hung with scratch-offs, plus a scratcher tool. Scratch-offs were one of the biggest hits at my hunt.", "add": "Get the tickets at a gas station."},
+    "movie": {"name": "Movie Night", "blurb": "A sampler of popcorn kernels, popcorn seasonings, popcorn bowls, and the boxes of candy you'd get at the theater. Expect a fight over the candy.", "add": "Add a movie theater gift card."},
     "coffee": {"name": "Better Coffee", "blurb": "An AeroPress, a warmer that keeps your mug hot, a syrup sampler, and a bag of good beans.", "add": "Pick up beans from a roaster near you."},
-    "kitchen": {"name": "Cook's Tools", "blurb": "The stuff people who cook actually reach for: a Microplane, Swiss Y-peelers, an instant-read thermometer, flaky sea salt, and a proper chef's knife.", "add": ""},
+    "kitchen": {"name": "Cook's Tools", "blurb": "The stuff you actually reach for when you cook: a Microplane, Swiss Y-peelers, an instant-read thermometer, flaky sea salt, and a proper chef's knife.", "add": ""},
     "hot": {"name": "Hot Sauce", "blurb": "A Melinda's set, Mike's Hot Honey, Truff, and mini Tabasco bottles. For the friend who puts hot sauce on everything.", "add": ""},
     "waffle": {"name": "Waffle Brunch", "blurb": "A mini waffle maker, ube waffle mix, the Will It Waffle? book, little jars of jam, and real maple syrup.", "add": ""},
     "garden": {"name": "Garden Bucket", "blurb": "A hori hori digging knife, Felco pruners, leather gloves, and seed packs, all packed in a 5-gallon bucket you can carry stuff in or flip over and sit on.", "add": "Get the bucket and lid at a hardware store."},
     "car": {"name": "Clean Car", "blurb": "Cleaning gel for the vents and cup holders, drying towels, a little cordless vacuum, a wash kit, and air fresheners.", "add": "Add a car-wash gift card."},
-    "lego": {"name": "Lego Flowers", "blurb": "The Lego bouquet, the mini orchid, and the succulents. People on Reddit say these get fought over every time.", "add": ""},
+    "lego": {"name": "Lego Flowers", "blurb": "The Lego bouquet, the mini orchid, and the succulents. Grown-ups get weirdly competitive over these.", "add": ""},
     "charge": {"name": "Never at 4%", "blurb": "A big Anker power bank, a small fast charger, a long braided cable, and an AirTag. For the friend who's always asking to borrow a charger.", "add": ""},
     "sleep": {"name": "Better Sleep", "blurb": "A Manta sleep mask, Intake magnetic nose strips, Loop earplugs, and a silk pillowcase. Good for light sleepers and anyone sharing a bed with a snorer.", "add": ""},
-    "throne": {"name": "Bathroom Upgrade", "blurb": "A Tushy bidet attachment, Poo-Pourri, a toilet night light that turns on when you walk in, and a Squatty Potty. It sounds like a joke, but a bidet is one of the things people on Reddit fought over.", "add": ""}
+    "throne": {"name": "Bathroom Upgrade", "blurb": "A Tushy bidet attachment, Poo-Pourri, a toilet night light that turns on when you walk in, and a Squatty Potty. It sounds like a joke, but that bidet is the real prize.", "add": ""}
   },
   "eggs_heading": "What to put in the eggs",
   "eggs_intro": "Most of this fits in a regular 3-inch plastic egg. Mix it up so every egg feels like a little win, and save the gold ones for basket tickets.",
@@ -47,7 +47,7 @@
     "drinks": {"name": "Drinks", "text": "Empty 25 ml mini bottles you fill yourself and finish with an Easter sticker. For the giant 6-inch eggs, a Smirnoff Ice or a canned cocktail fits."},
     "money": {"name": "Money and luck", "text": "Scratch-offs folded once, cash ($1s, a few $5s, and one $20), or a slip that says \"you won\" something. A $100-trillion Zimbabwe note makes a good gag."},
     "useful": {"name": "Useful little things", "text": "Lip balm, mini Aquaphor, mini hand cream, Tiger Balm, an electrolyte stick, travel Advil, nail clippers, a tiny flashlight, a Swiss Army Classic, a tape-measure keychain, a purse hook, small claw clips, or tea bags."},
-    "treats": {"name": "Treats", "text": "Lindor truffles, Ghirardelli squares, honey straws, mini Tabasco, mini jam jars, or Peeps lip balm. Someone on Reddit said it best: \"I love gifting things that disappear.\""},
+    "treats": {"name": "Treats", "text": "Lindor truffles, Ghirardelli squares, honey straws, mini Tabasco, mini jam jars, or Peeps lip balm. Stuff that gets eaten or used up is always a good call."},
     "golden": {"name": "Golden eggs", "text": "Basket tickets only. Nothing else goes in these, so a golden egg always means a basket."},
     "supplies": {"name": "What to buy", "text": "About 150 jumbo eggs, extra golden eggs, some 6-inch giant eggs, a roll of raffle tickets, bunny ears, the ring toss, and sacks for the race."}
   },
@@ -59,6 +59,6 @@
     "Super specific flavors only a few people like.",
     "Personal-care basics for people you don't know that well."
   ],
-  "disclosure": "The Amazon links on this page are affiliate links, so if you buy through them I earn a small amount, and it doesn't cost you anything extra.",
+  "disclosure": "The Amazon links on this page are affiliate links, so if you buy something through one I get a small cut. It doesn't cost you anything extra.",
   "footer": "Hide them well, fill every egg, and have fun watching your friends sprint."
 }
