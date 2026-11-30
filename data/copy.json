@@ -10,11 +10,11 @@
     },
     {
       "name": "Older folks go first",
-      "text": "The older crowd got about a two-minute head start. It's only fair."
+      "text": "Give the older crowd about a two-minute head start. It's only fair."
     },
     {
       "name": "Take a knee",
-      "text": "If your egg has a little bottle in it, you take a knee and do the shot right there. I filled tiny 25 ml bottles myself and stuck an Easter sticker on each one. If you don't drink, don't worry, there's plenty in the other eggs for you."
+      "text": "If someone finds a little bottle in their egg, they take a knee and do the shot right there. Fill tiny 25 ml bottles yourself and put an Easter sticker on each one. Non-drinkers have plenty to find in the other eggs."
     },
     {
       "name": "Hide them hard",
@@ -30,11 +30,11 @@
     },
     {
       "name": "Play some games too",
-      "text": "I got bunny-ear headbands for everyone, plus a blow-up bunny-ear ring toss, and we did potato-sack and egg-and-spoon races."
+      "text": "Get bunny-ear headbands for everyone and a blow-up bunny-ear ring toss, and run potato-sack and egg-and-spoon races."
     }
   ],
-  "baskets_heading": "The 30 prize baskets",
-  "baskets_intro": "One golden egg, one basket. The ones marked are the baskets I actually gave away last time, and the rest are ideas I've added since.",
+  "baskets_heading": "Prize baskets",
+  "baskets_intro": "One golden egg, one basket. Pick the ones that fit your crowd.",
   "baskets": {
     "grill": {
       "name": "Salt Block Grilling",
@@ -108,7 +108,7 @@
     },
     "lotto": {
       "name": "Lotto Tree",
-      "blurb": "A little tree hung with scratch-offs, plus a scratcher tool. Scratch-offs were one of the biggest hits at my hunt.",
+      "blurb": "A little tree hung with scratch-offs, plus a scratcher tool. Scratch-offs are always one of the biggest hits.",
       "add": "Get the tickets at a gas station."
     },
     "movie": {
@@ -204,7 +204,7 @@
     },
     "treats": {
       "name": "Treats",
-      "text": "Lindor truffles, Ghirardelli squares, honey straws, mini Tabasco, mini jam jars, or Peeps lip balm. Stuff that gets eaten or used up is always a good call."
+      "text": "Lindor truffles, Hawaiian Host chocolate macadamias, Ghirardelli squares, honey straws, mini Tabasco, mini jam jars, or Peeps lip balm. Stuff that gets eaten or used up is always a good call."
     },
     "golden": {
       "name": "Golden eggs",
