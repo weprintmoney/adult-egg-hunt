@@ -139,6 +139,36 @@
    ]
   },
   {
+   "id": "board",
+   "section": "eat",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Acacia serving board",
+     "search": "acacia wood charcuterie board",
+     "price": 30
+    },
+    {
+     "label": "Cheese knife set",
+     "search": "cheese knife set",
+     "price": 15
+    },
+    {
+     "label": "Fancy crackers",
+     "search": "Raincoast Crisps",
+     "price": 12
+    },
+    {
+     "label": "Fig jam",
+     "search": "Dalmatia fig spread",
+     "price": 8
+    },
+    {
+     "label": "Gift card to a local cheese shop"
+    }
+   ]
+  },
+  {
    "id": "beer",
    "section": "eat",
    "last_time": true,
@@ -242,6 +272,38 @@
    ]
   },
   {
+   "id": "tea",
+   "section": "eat",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Yerba mate gourd and filter straw set",
+     "search": "yerba mate gourd bombilla set",
+     "price": 25
+    },
+    {
+     "label": "Loose yerba mate",
+     "search": "Taragui yerba mate loose leaf",
+     "price": 14
+    },
+    {
+     "label": "Tea sampler",
+     "search": "loose leaf tea sampler gift set",
+     "price": 25
+    },
+    {
+     "label": "Electric kettle with temperature settings",
+     "search": "variable temperature electric kettle",
+     "price": 40
+    },
+    {
+     "label": "Honey straws",
+     "search": "honey straws",
+     "price": 10
+    }
+   ]
+  },
+  {
    "id": "kitchen",
    "section": "eat",
    "last_time": false,
@@ -252,9 +314,9 @@
      "price": 13
     },
     {
-     "label": "Kuhn Rikon Swiss peelers, 3 pack",
-     "asin": "B001BCFTWU",
-     "price": 16
+     "label": "Ulu knife with bowl",
+     "search": "ulu knife with chopping bowl",
+     "price": 30
     },
     {
      "label": "Lavatools Javelin thermometer",
@@ -496,6 +558,11 @@
    "last_time": false,
    "items": [
     {
+     "label": "Solo Stove Mesa tabletop fire pit",
+     "search": "Solo Stove Mesa",
+     "price": 100
+    },
+    {
      "label": "Fiskars X7 hatchet",
      "asin": "B0002YTO7E",
      "price": 38
@@ -544,6 +611,11 @@
      "label": "Tree Hut sugar scrub",
      "asin": "B01CGRN8IU",
      "price": 6
+    },
+    {
+     "label": "Laneige lip sleeping mask",
+     "search": "Laneige lip sleeping mask",
+     "price": 24
     }
    ]
   },
@@ -603,6 +675,31 @@
      "label": "Lindor truffles",
      "asin": "B00UXI3PEM",
      "price": 11
+    }
+   ]
+  },
+  {
+   "id": "mail",
+   "section": "cozy",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Stationery set",
+     "search": "stationery set with envelopes",
+     "price": 25
+    },
+    {
+     "label": "A book of Forever stamps"
+    },
+    {
+     "label": "A really good pen",
+     "search": "Pilot G2 Limited",
+     "price": 12
+    },
+    {
+     "label": "Wax seal kit",
+     "search": "wax seal stamp kit",
+     "price": 18
     }
    ]
   },
@@ -752,6 +849,33 @@
    ]
   },
   {
+   "id": "travel",
+   "section": "handy",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Handheld garment steamer",
+     "search": "handheld garment steamer travel",
+     "price": 30
+    },
+    {
+     "label": "Packing cubes",
+     "search": "packing cubes set",
+     "price": 22
+    },
+    {
+     "label": "Hanging toiletry bag",
+     "search": "hanging toiletry bag",
+     "price": 20
+    },
+    {
+     "label": "Travel-size Poo-Pourri",
+     "search": "Poo-Pourri travel size",
+     "price": 10
+    }
+   ]
+  },
+  {
    "id": "garden",
    "section": "handy",
    "last_time": false,
@@ -778,6 +902,14 @@
     },
     {
      "label": "5-gallon bucket and lid"
+    },
+    {
+     "label": "Terracotta pots",
+     "search": "terracotta pots with saucers",
+     "price": 20
+    },
+    {
+     "label": "An easy houseplant, like a pothos"
     }
    ]
   },
@@ -922,6 +1054,11 @@
    {
     "label": "Lindor truffles",
     "asin": "B00UXI3PEM",
+    "price": 0
+   },
+   {
+    "label": "Hawaiian Host chocolate macadamia nuts",
+    "search": "Hawaiian Host chocolate covered macadamia nuts",
     "price": 0
    },
    {

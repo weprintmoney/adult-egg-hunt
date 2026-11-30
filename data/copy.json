@@ -1,7 +1,7 @@
 {
   "title": "The Grown-Up Egg Hunt",
   "kicker": "Easter, for adults",
-  "intro": "A few years ago I threw an Easter egg hunt for grown-ups and everyone loved it. So I'm doing it again. Here's how I ran it, what I put in the eggs, and the 26 prize baskets everybody fights over.",
+  "intro": "A few years ago I threw an Easter egg hunt for grown-ups and everyone loved it. So I'm doing it again. Here's how I ran it, what I put in the eggs, and the 30 prize baskets everybody fights over.",
   "rules_heading": "How it works",
   "rules": [
     {
@@ -33,7 +33,7 @@
       "text": "I got bunny-ear headbands for everyone, plus a blow-up bunny-ear ring toss, and we did potato-sack and egg-and-spoon races."
     }
   ],
-  "baskets_heading": "The 26 prize baskets",
+  "baskets_heading": "The 30 prize baskets",
   "baskets_intro": "One golden egg, one basket. The ones marked are the baskets I actually gave away last time, and the rest are ideas I've added since.",
   "baskets": {
     "grill": {
@@ -88,12 +88,12 @@
     },
     "fire": {
       "name": "Backyard Fire",
-      "blurb": "A hatchet, roasting sticks that stretch out long, and fire starters. Nobody needs a hatchet, but everybody wants one.",
+      "blurb": "A little tabletop fire pit so they can do s'mores on a balcony, plus a hatchet, roasting sticks that stretch out long, and fire starters. Nobody needs a hatchet, but everybody wants one.",
       "add": "Add graham crackers, marshmallows, and chocolate for s'mores."
     },
     "spa": {
       "name": "Bath Night",
-      "blurb": "A Lush gift set, Epsom salts, shower steamers, a tray that sits across the tub, and a sugar scrub. It all gets used up, which is the point.",
+      "blurb": "A Lush gift set, Epsom salts, shower steamers, a tray that sits across the tub, a sugar scrub, and a lip mask to wear to bed. It all gets used up, which is the point.",
       "add": ""
     },
     "cozy": {
@@ -123,7 +123,7 @@
     },
     "kitchen": {
       "name": "Cook's Tools",
-      "blurb": "The stuff you actually reach for when you cook: a Microplane, Swiss Y-peelers, an instant-read thermometer, flaky sea salt, and a proper chef's knife.",
+      "blurb": "The stuff you actually reach for when you cook: a Microplane, an instant-read thermometer, flaky sea salt, and a proper chef's knife. Plus an ulu, the rocking knife with the curved blade, which everyone wants to try.",
       "add": ""
     },
     "hot": {
@@ -138,8 +138,8 @@
     },
     "garden": {
       "name": "Garden Bucket",
-      "blurb": "A hori hori digging knife, Felco pruners, leather gloves, and seed packs, all packed in a 5-gallon bucket you can carry stuff in or flip over and sit on.",
-      "add": "Get the bucket and lid at a hardware store."
+      "blurb": "A hori hori digging knife, Felco pruners, leather gloves, seed packs, and terracotta pots for something inside, all packed in a 5-gallon bucket you can carry stuff in or flip over and sit on.",
+      "add": "Get the bucket and lid at a hardware store, and an easy plant like a pothos from a nursery."
     },
     "car": {
       "name": "Clean Car",
@@ -164,6 +164,26 @@
     "throne": {
       "name": "Bathroom Upgrade",
       "blurb": "A Tushy bidet attachment, Poo-Pourri, a toilet night light that turns on when you walk in, and a Squatty Potty. It sounds like a joke, but that bidet is the real prize.",
+      "add": ""
+    },
+    "tea": {
+      "name": "Tea Time",
+      "blurb": "For the people who don't drink coffee. A yerba mate gourd with a filter straw and a bag of mate, a tea sampler, a kettle you can set to the right temperature, and honey straws.",
+      "add": "If there's a good bakery near you, add a couple of pastries the morning of."
+    },
+    "board": {
+      "name": "Board Night",
+      "blurb": "A wooden serving board, a set of cheese knives, nice crackers, and fig jam. Everything you need to put out a spread except the cheese.",
+      "add": "Add a gift card to a cheese shop near you so they can pick the cheese themselves."
+    },
+    "mail": {
+      "name": "Snail Mail",
+      "blurb": "Pretty stationery, a pen that's nice to write with, and a wax seal kit, so the next thank-you note actually gets sent.",
+      "add": "Get a book of Forever stamps at the post office. They usually have a few nice designs to pick from."
+    },
+    "travel": {
+      "name": "Weekend Away",
+      "blurb": "A little steamer so nothing comes out of the suitcase wrinkled, packing cubes, a toiletry bag that hangs on the back of the door, and a travel-size Poo-Pourri.",
       "add": ""
     }
   },
