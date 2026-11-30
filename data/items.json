@@ -1,0 +1,963 @@
+{
+ "tag": "charlcyeai-20",
+ "title_split": [
+  "The Grown-Up",
+  "EGG HUNT"
+ ],
+ "checked_note": "I checked every link on November 29, 2026. Listings change, so take a look before you buy.",
+ "sections": [
+  {
+   "id": "eat",
+   "theme": "t-butter",
+   "badge": "Cheers",
+   "pill": "Eat and drink"
+  },
+  {
+   "id": "play",
+   "theme": "t-mint",
+   "badge": "Game on",
+   "pill": "Play",
+   "style": "block"
+  },
+  {
+   "id": "cozy",
+   "theme": "t-lilac",
+   "badge": "Treat yourself",
+   "pill": "Cozy and pampered"
+  },
+  {
+   "id": "handy",
+   "theme": "t-sky",
+   "badge": "Handy",
+   "pill": "Useful stuff",
+   "style": "block"
+  }
+ ],
+ "rule_words": [
+  "Gold",
+  "2 min",
+  "Knee",
+  "Hide",
+  "Private",
+  "Full",
+  "Games"
+ ],
+ "egg_words": {
+  "drinks": "Sip",
+  "money": "Luck",
+  "useful": "Handy",
+  "treats": "Yum",
+  "golden": "Gold",
+  "supplies": "Buy"
+ },
+ "baskets": [
+  {
+   "id": "grill",
+   "section": "eat",
+   "last_time": true,
+   "items": [
+    {
+     "label": "Himalayan salt block with tray",
+     "asin": "B07Q844KLR",
+     "price": 41
+    },
+    {
+     "label": "Salt Block Grilling cookbook",
+     "asin": "1449483151",
+     "price": 25
+    },
+    {
+     "label": "Wireless meat thermometer",
+     "asin": "B01GE77QT0",
+     "price": 34
+    },
+    {
+     "label": "BBQ rub sampler",
+     "asin": "B0H1SQBWHH",
+     "price": 17
+    },
+    {
+     "label": "Bristle-free grill brush",
+     "asin": "B07F731D86",
+     "price": 18
+    }
+   ]
+  },
+  {
+   "id": "whiskey",
+   "section": "eat",
+   "last_time": true,
+   "items": [
+    {
+     "label": "Venero crystal whiskey glasses, set of 4",
+     "asin": "B073QQ3V3C",
+     "price": 26
+    },
+    {
+     "label": "Clear ice ball maker",
+     "asin": "B08L7PJK9M",
+     "price": 34
+    },
+    {
+     "label": "Scratch & Sniff whiskey guide",
+     "asin": "0544520602",
+     "price": 27
+    },
+    {
+     "label": "A bottle of whiskey"
+    }
+   ]
+  },
+  {
+   "id": "wine",
+   "section": "eat",
+   "last_time": true,
+   "items": [
+    {
+     "label": "Secura electric wine opener",
+     "asin": "B01261VEOG",
+     "price": 20
+    },
+    {
+     "label": "Scratch & Sniff wine guide",
+     "asin": "0544005031",
+     "price": 13
+    },
+    {
+     "label": "Vacu Vin wine saver",
+     "asin": "B004O0TJFY",
+     "price": 14
+    },
+    {
+     "label": "Stemless wine glasses, set of 4",
+     "asin": "B0FMRKG1SM",
+     "price": 12
+    },
+    {
+     "label": "A bottle of wine"
+    }
+   ]
+  },
+  {
+   "id": "beer",
+   "section": "eat",
+   "last_time": true,
+   "items": [
+    {
+     "label": "Host Freeze pint glasses, set of 2",
+     "asin": "B08SMQ7N19",
+     "price": 25
+    },
+    {
+     "label": "OXO steel bottle opener",
+     "asin": "B01N5SZTPR",
+     "price": 11
+    },
+    {
+     "label": "Scratch & Sniff Guide to Beer",
+     "search": "Scratch & Sniff Guide to Beer book",
+     "price": 15
+    },
+    {
+     "label": "Local six-pack"
+    },
+    {
+     "label": "Brewery gift certificate"
+    }
+   ]
+  },
+  {
+   "id": "coffee",
+   "section": "eat",
+   "last_time": false,
+   "items": [
+    {
+     "label": "AeroPress coffee maker",
+     "asin": "B0047BIWSK",
+     "price": 30
+    },
+    {
+     "label": "Mug warmer",
+     "asin": "B0D9N7K3V9",
+     "price": 10
+    },
+    {
+     "label": "Torani syrup sampler",
+     "search": "Torani syrup variety pack",
+     "price": 25
+    },
+    {
+     "label": "Atlas Coffee Club whole-bean sampler",
+     "asin": "B09GW99L8W",
+     "price": 32
+    },
+    {
+     "label": "Beans from a local roaster"
+    }
+   ]
+  },
+  {
+   "id": "kitchen",
+   "section": "eat",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Microplane zester",
+     "asin": "B00004S7V8",
+     "price": 13
+    },
+    {
+     "label": "Kuhn Rikon Swiss peelers, 3 pack",
+     "asin": "B001BCFTWU",
+     "price": 16
+    },
+    {
+     "label": "Lavatools Javelin thermometer",
+     "asin": "B00GRFHXVQ",
+     "price": 24
+    },
+    {
+     "label": "Maldon sea salt flakes",
+     "asin": "B086XGH24W",
+     "price": 15
+    },
+    {
+     "label": "Victorinox Fibrox 8-inch chef's knife",
+     "asin": "B008M5U1C2",
+     "price": 47
+    }
+   ]
+  },
+  {
+   "id": "hot",
+   "section": "eat",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Melinda's hot sauce 5-pack",
+     "asin": "B078JBZBW5",
+     "price": 22
+    },
+    {
+     "label": "Mike's Hot Honey",
+     "asin": "B085B1YZ8Q",
+     "price": 12
+    },
+    {
+     "label": "Truff hot sauce",
+     "asin": "B07HMJWCNL",
+     "price": 8
+    },
+    {
+     "label": "Mini Tabasco bottles",
+     "asin": "B0FRZKJ4BR",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "waffle",
+   "section": "eat",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Dash mini waffle maker",
+     "asin": "B010TCP3SC",
+     "price": 11
+    },
+    {
+     "label": "Ube mochi waffle mix",
+     "asin": "B0966VMZ5J",
+     "price": 19
+    },
+    {
+     "label": "Will It Waffle? cookbook",
+     "asin": "0761176462",
+     "price": 15
+    },
+    {
+     "label": "Bonne Maman mini jams",
+     "asin": "B01GEKRTOO",
+     "price": 14
+    },
+    {
+     "label": "Vermont maple syrup",
+     "asin": "B00248E7ZK",
+     "price": 14
+    }
+   ]
+  },
+  {
+   "id": "games",
+   "section": "play",
+   "last_time": true,
+   "items": [
+    {
+     "label": "Herd Mentality",
+     "asin": "B093HBBMPT",
+     "price": 17
+    },
+    {
+     "label": "Beat That! with expansion",
+     "asin": "B09HG3YM7J",
+     "price": 25
+    },
+    {
+     "label": "Don't Get Got",
+     "asin": "B0937J6ZH9",
+     "price": 20
+    },
+    {
+     "label": "Incohearent",
+     "asin": "B07QSCQMXV",
+     "price": 13
+    },
+    {
+     "label": "Cards Against Humanity",
+     "asin": "B004S8F7QM",
+     "price": 23
+    }
+   ]
+  },
+  {
+   "id": "lotto",
+   "section": "play",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Scratch-off tickets"
+    },
+    {
+     "label": "Lighted money tree to hang them on",
+     "asin": "B0BX5G9F34",
+     "price": 14
+    },
+    {
+     "label": "Scratcher keychain",
+     "asin": "B0BKRRF7D5",
+     "price": 4
+    }
+   ]
+  },
+  {
+   "id": "lego",
+   "section": "play",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Lego flower bouquet",
+     "asin": "B08HW1L75J",
+     "price": 48
+    },
+    {
+     "label": "Lego mini orchid",
+     "asin": "B0DJ19VGDD",
+     "price": 24
+    },
+    {
+     "label": "Lego succulents",
+     "asin": "B09Q4GWMZQ",
+     "price": 28
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "section": "play",
+   "last_time": true,
+   "items": [
+    {
+     "label": "Kodak Step pocket photo printer",
+     "asin": "B08C72V1LB",
+     "price": 75
+    },
+    {
+     "label": "Kodak 2x3 photo paper, 50 sheets",
+     "asin": "B075WY7RRY",
+     "price": 24
+    },
+    {
+     "label": "Mini photo album",
+     "asin": "B0H2HW5DNY",
+     "price": 22
+    }
+   ]
+  },
+  {
+   "id": "fidget",
+   "section": "play",
+   "last_time": true,
+   "items": [
+    {
+     "label": "Shashibo cube",
+     "search": "Shashibo shape shifting box",
+     "price": 25
+    },
+    {
+     "label": "ONO Roller",
+     "asin": "B0CKTX7XYZ",
+     "price": 28
+    },
+    {
+     "label": "Magnetic rings",
+     "asin": "B0993R356C",
+     "price": 7
+    },
+    {
+     "label": "Metal infinity cube",
+     "asin": "B0FD7Q98Z3",
+     "price": 18
+    },
+    {
+     "label": "Keyboard cleaning gel",
+     "asin": "B0F37SM64S",
+     "price": 6
+    }
+   ]
+  },
+  {
+   "id": "movie",
+   "section": "play",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Amish Country popcorn sampler",
+     "asin": "B07X6KGBH5",
+     "price": 35
+    },
+    {
+     "label": "Popcorn seasoning minis",
+     "asin": "B00H727M6O",
+     "price": 9
+    },
+    {
+     "label": "Popcorn bowls",
+     "asin": "B08CN8QPQ4",
+     "price": 22
+    },
+    {
+     "label": "Theater-box candy, 12 pack",
+     "asin": "B00C2M5G30",
+     "price": 15
+    },
+    {
+     "label": "Movie theater gift card"
+    }
+   ]
+  },
+  {
+   "id": "fire",
+   "section": "play",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Fiskars X7 hatchet",
+     "asin": "B0002YTO7E",
+     "price": 38
+    },
+    {
+     "label": "Telescoping roasting sticks",
+     "asin": "B0CD6RXJSW",
+     "price": 6
+    },
+    {
+     "label": "Rutland fire starters",
+     "asin": "B00138MO16",
+     "price": 25
+    },
+    {
+     "label": "S'mores fixings"
+    }
+   ]
+  },
+  {
+   "id": "spa",
+   "section": "cozy",
+   "last_time": true,
+   "items": [
+    {
+     "label": "A Lush gift set",
+     "url": "https://www.lush.com/us/en_us",
+     "price": 55
+    },
+    {
+     "label": "Dr Teal's lavender Epsom salt",
+     "asin": "B00LW1KAYC",
+     "price": 6
+    },
+    {
+     "label": "Shower steamers",
+     "asin": "B0DFCCKCTS",
+     "price": 10
+    },
+    {
+     "label": "Bamboo bathtub tray",
+     "asin": "B0D2SJB6RG",
+     "price": 22
+    },
+    {
+     "label": "Tree Hut sugar scrub",
+     "asin": "B01CGRN8IU",
+     "price": 6
+    }
+   ]
+  },
+  {
+   "id": "cozy",
+   "section": "cozy",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Minky Couture blanket",
+     "search": "Minky Couture blanket",
+     "price": 60
+    },
+    {
+     "label": "Cloud socks",
+     "asin": "B09319MZJN",
+     "price": 15
+    },
+    {
+     "label": "Ocoopa rechargeable hand warmers",
+     "asin": "B0FHW5ZJ49",
+     "price": 14
+    },
+    {
+     "label": "Bunny slippers",
+     "asin": "B07JMWN89B",
+     "price": 28
+    },
+    {
+     "label": "Candle warmer lamp",
+     "asin": "B0FM3RB7C7",
+     "price": 16
+    }
+   ]
+  },
+  {
+   "id": "date",
+   "section": "cozy",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Massage oil candle",
+     "asin": "B0CK5LP5BP",
+     "price": 27
+    },
+    {
+     "label": "The Adventure Challenge, couples edition",
+     "asin": "B087Q6NV9V",
+     "price": 25
+    },
+    {
+     "label": "We're Not Really Strangers",
+     "asin": "B092GM9NWH",
+     "price": 18
+    },
+    {
+     "label": "Lindor truffles",
+     "asin": "B00UXI3PEM",
+     "price": 11
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "section": "cozy",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Manta sleep mask",
+     "asin": "B07PRG2CQY",
+     "price": 31
+    },
+    {
+     "label": "Intake nasal strips starter kit",
+     "asin": "B0C15R4FN8",
+     "price": 32
+    },
+    {
+     "label": "Loop Quiet earplugs",
+     "asin": "B0D3V61JC8",
+     "price": 20
+    },
+    {
+     "label": "Silk pillowcases, 2 pack",
+     "asin": "B0CHQG4F41",
+     "price": 21
+    }
+   ]
+  },
+  {
+   "id": "reader",
+   "section": "cozy",
+   "last_time": true,
+   "items": [
+    {
+     "label": "Best American Short Stories 2026",
+     "search": "The Best American Short Stories 2026 paperback",
+     "price": 19
+    },
+    {
+     "label": "Best American Mystery and Suspense 2026",
+     "search": "The Best American Mystery and Suspense 2026 paperback",
+     "price": 19
+    },
+    {
+     "label": "Glocusent clip-on book light",
+     "asin": "B09W5TKCGC",
+     "price": 14
+    },
+    {
+     "label": "Mr. Pen no-bleed highlighters",
+     "asin": "B07Z58G3M6",
+     "price": 12
+    },
+    {
+     "label": "Kindle Paperwhite (the splurge)",
+     "asin": "B0GHTD6Q5C",
+     "price": 0
+    }
+   ]
+  },
+  {
+   "id": "throne",
+   "section": "cozy",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Tushy bidet attachment",
+     "asin": "B08VS11Z1N",
+     "price": 89
+    },
+    {
+     "label": "Poo-Pourri",
+     "asin": "B0108Y8JHS",
+     "price": 10
+    },
+    {
+     "label": "Motion toilet night lights",
+     "asin": "B0CSNL3SHV",
+     "price": 10
+    },
+    {
+     "label": "Squatty Potty",
+     "asin": "B00HSR1B9W",
+     "price": 23
+    }
+   ]
+  },
+  {
+   "id": "pocket",
+   "section": "handy",
+   "last_time": true,
+   "items": [
+    {
+     "label": "Streamlight Wedge flashlight",
+     "asin": "B08XLWKM4J",
+     "price": 76
+    },
+    {
+     "label": "Victorinox Swiss Army Classic",
+     "asin": "B092DY7TBD",
+     "price": 22
+    },
+    {
+     "label": "Craftsman keychain tape measure",
+     "asin": "B0BM5XZFWM",
+     "price": 4
+    },
+    {
+     "label": "Multitool pen set",
+     "asin": "B081M8F7N7",
+     "price": 16
+    },
+    {
+     "label": "Keychain screwdriver",
+     "asin": "B08HL2NRY7",
+     "price": 4
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "section": "handy",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Anker 25K power bank",
+     "asin": "B0DCBB2YTR",
+     "price": 91
+    },
+    {
+     "label": "Anker Nano 30W charger",
+     "asin": "B0B2MM1W65",
+     "price": 13
+    },
+    {
+     "label": "Anker 10-foot USB-C cable",
+     "asin": "B08PVPTNZL",
+     "price": 9
+    },
+    {
+     "label": "Apple AirTag",
+     "asin": "B0GJTFXNRX",
+     "price": 18
+    }
+   ]
+  },
+  {
+   "id": "garden",
+   "section": "handy",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Nisaku hori hori knife",
+     "asin": "B0007WFG2I",
+     "price": 19
+    },
+    {
+     "label": "Felco F2 pruners",
+     "asin": "B00023RYS6",
+     "price": 58
+    },
+    {
+     "label": "Thorn-proof gloves",
+     "asin": "B0DSFR2TMS",
+     "price": 18
+    },
+    {
+     "label": "Heirloom seed packs",
+     "asin": "B0DPJDQZBT",
+     "price": 9
+    },
+    {
+     "label": "5-gallon bucket and lid"
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "section": "handy",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Cleaning gel",
+     "asin": "B0F37SM64S",
+     "price": 6
+    },
+    {
+     "label": "Microfiber drying towels",
+     "asin": "B0CY2XW4GB",
+     "price": 13
+    },
+    {
+     "label": "Cordless handheld vacuum",
+     "asin": "B0H8S6939M",
+     "price": 30
+    },
+    {
+     "label": "Chemical Guys 7-piece wash kit",
+     "asin": "B09R5TGLFR",
+     "price": 32
+    },
+    {
+     "label": "Little Trees air fresheners",
+     "asin": "B07VQ2BLFW",
+     "price": 13
+    },
+    {
+     "label": "Car-wash gift card"
+    }
+   ]
+  }
+ ],
+ "eggs": {
+  "drinks": [
+   {
+    "label": "Belle Vous 25 ml mini bottles, 48 pack",
+    "asin": "B08YQL33YK",
+    "price": 0
+   },
+   {
+    "label": "Easter stickers, roll of 500",
+    "asin": "B0DRCZ6HSK",
+    "price": 0
+   },
+   {
+    "label": "Giant 6-inch eggs",
+    "asin": "B0CSYJ1L4Z",
+    "price": 0
+   },
+   {
+    "label": "Whatever you like to pour"
+   }
+  ],
+  "money": [
+   {
+    "label": "Scratch-off tickets"
+   },
+   {
+    "label": "Cash"
+   },
+   {
+    "label": "$100-trillion Zimbabwe notes",
+    "asin": "B0H12YFY88",
+    "price": 0
+   },
+   {
+    "label": "Scratcher keychain",
+    "asin": "B0BKRRF7D5",
+    "price": 0
+   }
+  ],
+  "useful": [
+   {
+    "label": "Burt's Bees lip balm",
+    "asin": "B01N2UBGQJ",
+    "price": 0
+   },
+   {
+    "label": "Aquaphor lip repair",
+    "asin": "B004FHZKOA",
+    "price": 0
+   },
+   {
+    "label": "Mini hand creams",
+    "asin": "B0CJJHFDK8",
+    "price": 0
+   },
+   {
+    "label": "Tiger Balm",
+    "asin": "B08PL4BY5S",
+    "price": 0
+   },
+   {
+    "label": "Liquid I.V. sticks",
+    "asin": "B0CG7W485N",
+    "price": 0
+   },
+   {
+    "label": "Travel ibuprofen packets",
+    "search": "ibuprofen travel packets",
+    "price": 0
+   },
+   {
+    "label": "Seki Edge nail clippers",
+    "asin": "B000F35R00",
+    "price": 0
+   },
+   {
+    "label": "Keychain flashlight",
+    "asin": "B0FQVF22W2",
+    "price": 0
+   },
+   {
+    "label": "Swiss Army Classic",
+    "asin": "B092DY7TBD",
+    "price": 0
+   },
+   {
+    "label": "Keychain tape measure",
+    "asin": "B0BM5XZFWM",
+    "price": 0
+   },
+   {
+    "label": "Purse hook",
+    "search": "purse hook for table",
+    "price": 0
+   },
+   {
+    "label": "Small claw clips",
+    "asin": "B0DFPM12PH",
+    "price": 0
+   },
+   {
+    "label": "Tea bag sampler",
+    "asin": "B0DJ3CFNP3",
+    "price": 0
+   }
+  ],
+  "treats": [
+   {
+    "label": "Lindor truffles",
+    "asin": "B00UXI3PEM",
+    "price": 0
+   },
+   {
+    "label": "Ghirardelli squares",
+    "search": "Ghirardelli squares assorted",
+    "price": 0
+   },
+   {
+    "label": "Honey straws",
+    "asin": "B01LZEMPQ3",
+    "price": 0
+   },
+   {
+    "label": "Mini Tabasco bottles",
+    "asin": "B0FRZKJ4BR",
+    "price": 0
+   },
+   {
+    "label": "Bonne Maman mini jams",
+    "asin": "B01GEKRTOO",
+    "price": 0
+   },
+   {
+    "label": "Peeps lip balm",
+    "asin": "B084Z9QCN3",
+    "price": 0
+   }
+  ],
+  "golden": [
+   {
+    "label": "Golden eggs, 30 pack",
+    "asin": "B0FQJY8MWK",
+    "price": 0
+   },
+   {
+    "label": "Golden raffle tickets",
+    "asin": "B0G2BPY9P5",
+    "price": 0
+   }
+  ],
+  "supplies": [
+   {
+    "label": "3-inch eggs, 100 pack",
+    "asin": "B08Q3PSKKQ",
+    "price": 0
+   },
+   {
+    "label": "Golden eggs, 30 pack",
+    "asin": "B0FQJY8MWK",
+    "price": 0
+   },
+   {
+    "label": "Giant 6-inch eggs",
+    "asin": "B0CSYJ1L4Z",
+    "price": 0
+   },
+   {
+    "label": "Golden raffle tickets",
+    "asin": "B0G2BPY9P5",
+    "price": 0
+   },
+   {
+    "label": "Bunny ears, 12 pack",
+    "asin": "B0GFD8ZG7N",
+    "price": 0
+   },
+   {
+    "label": "Bunny-ear ring toss",
+    "asin": "B0GK5L6RL1",
+    "price": 0
+   },
+   {
+    "label": "Potato sack race bags",
+    "asin": "B0977M3SMB",
+    "price": 0
+   }
+  ]
+ }
+}
