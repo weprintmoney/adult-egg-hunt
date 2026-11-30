@@ -44,14 +44,13 @@ def budget(items):
 
 def basket(n, b):
     c = COPY["baskets"][b["id"]]
-    mark = '<span class="mark">I gave this one away last time</span>' if b.get("last_time") else ""
     add = f'<p class="add">{E(c["add"])}</p>' if c.get("add") else ""
     cost = budget(b["items"])
     cost = f'<p class="cost">{cost} to put together</p>' if cost else ""
     chips = "".join(chip(i) for i in b["items"])
     return (
         f'<li class="item"><div class="egg"><small>Basket</small><b>{n}</b></div><div class="txt">'
-        f'<h3>{E(c["name"])}</h3>{mark}<p>{E(c["blurb"])}</p><div class="chips">{chips}</div>{add}{cost}</div></li>'
+        f'<h3>{E(c["name"])}</h3><p>{E(c["blurb"])}</p><div class="chips">{chips}</div>{add}{cost}</div></li>'
     )
 
 
@@ -104,7 +103,6 @@ a{color:inherit}
 .egg.gold{background:linear-gradient(145deg,#fff1a8,#f5c542 45%,#d99a1a);color:#5b3b00}
 .txt h3{margin:0 0 .25em;font-family:"Playfair Display",serif;font-weight:700;font-size:clamp(19px,4.4vw,23px);line-height:1.2}
 .txt p{margin:0 0 .7em;color:var(--muted);font-size:15px}
-.mark{display:inline-block;margin:0 0 .6em;padding:.2em .8em;border-radius:999px;background:linear-gradient(145deg,#fff1a8,#f5c542);color:#5b3b00;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 .7em}
 .chip{font-size:13px;font-weight:700;text-decoration:none;padding:.35em .9em;border-radius:999px;border:2px solid var(--ink);line-height:1.3}
 a.chip::after{content:" \\2192"}
@@ -188,7 +186,7 @@ page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <a class="shop" href="#rules">HOW IT WORKS</a>
 <nav class="nav">{nav}</nav></header>
 {"".join(parts)}
-<footer><b>{E(COPY["title"])}</b><p>{E(COPY["footer"])}</p><p>{E(COPY["disclosure"])}</p><p>{E(DATA["checked_note"])}</p></footer>
+<footer><b>{E(COPY["title"])}</b><p>{E(COPY["footer"])}</p><p>{E(COPY["disclosure"])}</p></footer>
 </body></html>"""
 (ROOT / "site").mkdir(exist_ok=True)
 (ROOT / "site" / "index.html").write_text(page)
