@@ -1,6 +1,6 @@
 # The Grown-Up Egg Hunt
 
-A one-page guide to throwing an Easter egg hunt for adults: the rules, 25 prize baskets, and what to put in the eggs.
+A one-page guide to throwing an Easter egg hunt for adults: the rules, 26 prize baskets, and what to put in the eggs.
 
 Live at https://weprintmoney.github.io/adult-egg-hunt/
 

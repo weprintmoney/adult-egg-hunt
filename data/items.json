@@ -167,6 +167,51 @@
    ]
   },
   {
+   "id": "herb",
+   "section": "eat",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Vintage Blossom cones",
+     "url": "https://shopmaryjae.com/products/vintage-blossom-cones",
+     "price": 14
+    },
+    {
+     "label": "Pink Bow cones",
+     "url": "https://shopmaryjae.com/products/pink-bow-cones",
+     "price": 13
+    },
+    {
+     "label": "Rose wraps",
+     "url": "https://shopmaryjae.com/products/blazy-susan-rose-wraps",
+     "price": 2.5
+    },
+    {
+     "label": "Rolling machine",
+     "url": "https://shopmaryjae.com/products/rolling-machine",
+     "price": 8
+    },
+    {
+     "label": "Jae Holder",
+     "url": "https://shopmaryjae.com/products/maryjae-jae-holder",
+     "price": 30
+    },
+    {
+     "label": "Mini tabletop grinder",
+     "url": "https://shopmaryjae.com/products/mini-tabletop-colorblock-grinder",
+     "price": 40
+    },
+    {
+     "label": "Cat pill case",
+     "url": "https://shopmaryjae.com/products/cat-pill-case",
+     "price": 15
+    },
+    {
+     "label": "The flower, where it's legal"
+    }
+   ]
+  },
+  {
    "id": "coffee",
    "section": "eat",
    "last_time": false,

@@ -1,7 +1,7 @@
 {
   "title": "The Grown-Up Egg Hunt",
   "kicker": "Easter, for adults",
-  "intro": "A few years ago I threw an Easter egg hunt for grown-ups and everyone loved it. So I'm doing it again. Here's how I ran it, what I put in the eggs, and the 25 prize baskets everybody fights over.",
+  "intro": "A few years ago I threw an Easter egg hunt for grown-ups and everyone loved it. So I'm doing it again. Here's how I ran it, what I put in the eggs, and the 26 prize baskets everybody fights over.",
   "rules_heading": "How it works",
   "rules": [
     {
@@ -33,7 +33,7 @@
       "text": "I got bunny-ear headbands for everyone, plus a blow-up bunny-ear ring toss, and we did potato-sack and egg-and-spoon races."
     }
   ],
-  "baskets_heading": "The 25 prize baskets",
+  "baskets_heading": "The 26 prize baskets",
   "baskets_intro": "One golden egg, one basket. The ones marked are the baskets I actually gave away last time, and the rest are ideas I've added since.",
   "baskets": {
     "grill": {
@@ -55,6 +55,11 @@
       "name": "Cold One",
       "blurb": "Pint glasses you keep in the freezer, a good opener, and a scratch-and-sniff beer guide.",
       "add": "Add a six-pack from a local brewery and a gift certificate there."
+    },
+    "herb": {
+      "name": "Pretty Pre-Rolls",
+      "blurb": "Floral pre-roll cones (Vintage Blossom and Pink Bow), Rose Wraps, a little machine so nobody has to roll by hand, a Jae Holder, a small tabletop grinder, and a pill case with a cat on it. It's all pretty enough to leave out on a shelf.",
+      "add": "Pick up the flower yourself, and only where it's legal."
     },
     "reader": {
       "name": "Book Lover",
