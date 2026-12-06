@@ -129,9 +129,9 @@
      "price": 14
     },
     {
-     "label": "Stemless wine glasses, set of 4",
-     "asin": "B0FMRKG1SM",
-     "price": 12
+     "label": "Schott Zwiesel stemless wine glasses, set of 6",
+     "asin": "B015OSB0E2",
+     "price": 55
     },
     {
      "label": "A bottle of wine"
@@ -252,9 +252,14 @@
      "price": 30
     },
     {
-     "label": "Mug warmer",
-     "asin": "B0D9N7K3V9",
-     "price": 10
+     "label": "Ember Mug 2",
+     "asin": "B0HMMKMRWQ",
+     "price": 130
+    },
+    {
+     "label": "Timemore C3 hand burr grinder",
+     "asin": "B09TKJGWH3",
+     "price": 70
     },
     {
      "label": "Torani syrup sampler",
@@ -292,9 +297,9 @@
      "price": 25
     },
     {
-     "label": "Electric kettle with temperature settings",
-     "search": "variable temperature electric kettle",
-     "price": 40
+     "label": "COSORI gooseneck kettle with temperature presets",
+     "asin": "B0CMH7N1R1",
+     "price": 70
     },
     {
      "label": "Honey straws",
@@ -854,9 +859,9 @@
    "last_time": false,
    "items": [
     {
-     "label": "Handheld garment steamer",
-     "search": "handheld garment steamer travel",
-     "price": 30
+     "label": "Conair Turbo ExtremeSteam, dual voltage",
+     "asin": "B0CW54GXY6",
+     "price": 45
     },
     {
      "label": "Packing cubes",
@@ -929,9 +934,9 @@
      "price": 13
     },
     {
-     "label": "Cordless handheld vacuum",
-     "asin": "B0H8S6939M",
-     "price": 30
+     "label": "Fanttik Slim V8 APEX cordless vacuum",
+     "asin": "B0CQYTNNW7",
+     "price": 60
     },
     {
      "label": "Chemical Guys 7-piece wash kit",

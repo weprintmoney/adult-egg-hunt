@@ -48,7 +48,7 @@
     },
     "wine": {
       "name": "Wine Night",
-      "blurb": "An electric opener so nobody fights with a cork, a vacuum stopper to save what's left, stemless glasses, and a scratch-and-sniff wine guide.",
+      "blurb": "An electric opener so nobody fights with a cork, a vacuum stopper to save what's left, Schott Zwiesel stemless glasses that hold up in the dishwasher, and a scratch-and-sniff wine guide.",
       "add": "Add a bottle you like."
     },
     "beer": {
@@ -118,7 +118,7 @@
     },
     "coffee": {
       "name": "Better Coffee",
-      "blurb": "An AeroPress, a warmer that keeps your mug hot, a syrup sampler, and a bag of good beans.",
+      "blurb": "An AeroPress, a hand burr grinder for the beans, an Ember mug that keeps coffee at the temperature you set, a syrup sampler, and a bag of good beans.",
       "add": "Pick up beans from a roaster near you."
     },
     "kitchen": {
@@ -143,7 +143,7 @@
     },
     "car": {
       "name": "Clean Car",
-      "blurb": "Cleaning gel for the vents and cup holders, drying towels, a little cordless vacuum, a wash kit, and air fresheners.",
+      "blurb": "Cleaning gel for the vents and cup holders, drying towels, a Fanttik cordless vacuum with real suction, a wash kit, and air fresheners.",
       "add": "Add a car-wash gift card."
     },
     "lego": {
@@ -168,7 +168,7 @@
     },
     "tea": {
       "name": "Tea Time",
-      "blurb": "For the people who don't drink coffee. A yerba mate gourd with a filter straw and a bag of mate, a tea sampler, a kettle you can set to the right temperature, and honey straws.",
+      "blurb": "For the people who don't drink coffee. A yerba mate gourd with a filter straw and a bag of mate, a tea sampler, a COSORI kettle you can set to the right temperature, and honey straws.",
       "add": "If there's a good bakery near you, add a couple of pastries the morning of."
     },
     "board": {
@@ -183,7 +183,7 @@
     },
     "travel": {
       "name": "Weekend Away",
-      "blurb": "A little steamer so nothing comes out of the suitcase wrinkled, packing cubes, a toiletry bag that hangs on the back of the door, and a travel-size Poo-Pourri.",
+      "blurb": "A Conair steamer that works on any country's voltage, so nothing comes out of the suitcase wrinkled, packing cubes, a toiletry bag that hangs on the back of the door, and a travel-size Poo-Pourri.",
       "add": ""
     }
   },
