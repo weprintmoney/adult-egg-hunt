@@ -10,8 +10,8 @@ data = json.loads((ROOT / "data" / "items.json").read_text())
 errors = []
 
 ids = [b["id"] for b in data["baskets"]]
-if len(ids) != 30 or len(set(ids)) != 30:
-    errors.append(f"expected 30 distinct baskets, found {len(ids)} ({len(set(ids))} distinct)")
+if len(ids) != 31 or len(set(ids)) != 31:
+    errors.append(f"expected 31 distinct baskets, found {len(ids)} ({len(set(ids))} distinct)")
 for missing in set(ids) ^ set(copy["baskets"]):
     errors.append(f"basket '{missing}' is in only one of copy.json / items.json")
 sections = {s["id"] for s in data["sections"]}
@@ -42,4 +42,4 @@ if "affiliate" not in copy["disclosure"].lower():
 if errors:
     print("\n".join("FAIL: " + e for e in errors))
     sys.exit(1)
-print(f"ok: 30 baskets, {len(everything)} items, {sum(1 for i in everything if i.get('asin'))} direct Amazon links")
+print(f"ok: 31 baskets, {len(everything)} items, {sum(1 for i in everything if i.get('asin'))} direct Amazon links")

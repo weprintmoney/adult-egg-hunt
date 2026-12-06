@@ -625,6 +625,38 @@
    ]
   },
   {
+   "id": "glow",
+   "section": "cozy",
+   "last_time": false,
+   "items": [
+    {
+     "label": "Omnilux Contour Face red light mask",
+     "url": "https://omniluxled.com/products/omnilux-contour-face",
+     "price": 395
+    },
+    {
+     "label": "Biodance Bio-Collagen overnight masks",
+     "asin": "B0B2RM68G2",
+     "price": 19
+    },
+    {
+     "label": "Medicube Zero Pore Pads 2.0",
+     "asin": "B09V7Z4TJG",
+     "price": 25
+    },
+    {
+     "label": "COSRX snail mucin essence",
+     "search": "COSRX Advanced Snail 96 Mucin Power Essence",
+     "price": 18
+    },
+    {
+     "label": "ESARORA ice roller",
+     "asin": "B01E8IZ4ZA",
+     "price": 15
+    }
+   ]
+  },
+  {
    "id": "cozy",
    "section": "cozy",
    "last_time": false,

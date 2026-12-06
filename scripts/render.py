@@ -155,7 +155,7 @@ for s in SECTIONS:
     lead = f'<p class="lead">{E(COPY["baskets_intro"])}</p>' if first else ""
     first = False
     parts.append(section(s["id"], s["theme"], s["badge"], s["pill"], f'{lead}<ul class="items">{"".join(rows)}</ul>', s.get("style", "script")))
-assert n == 30, n
+assert n == 31, n
 
 # Eggs
 rows = []
