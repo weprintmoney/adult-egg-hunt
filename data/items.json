@@ -346,6 +346,11 @@
    "last_time": false,
    "items": [
     {
+     "label": "Hot Ones Classic Trio: Buffalo, Los Calientes Verde, The Last Dab",
+     "asin": "B0CTD7K25V",
+     "price": 40
+    },
+    {
      "label": "Melinda's hot sauce 5-pack",
      "asin": "B078JBZBW5",
      "price": 22
@@ -361,9 +366,9 @@
      "price": 8
     },
     {
-     "label": "Mini Tabasco bottles",
-     "asin": "B0FRZKJ4BR",
-     "price": 12
+     "label": "Momofuku Chili Crunch",
+     "asin": "B09DS5J8F9",
+     "price": 11
     }
    ]
   },
