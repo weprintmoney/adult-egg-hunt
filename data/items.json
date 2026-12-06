@@ -45,7 +45,10 @@
  "egg_words": {
   "drinks": "Sip",
   "money": "Luck",
+  "fancy": "Ooh",
+  "recovery": "Oof",
   "useful": "Handy",
+  "fun": "Play",
   "treats": "Yum",
   "golden": "Gold",
   "supplies": "Buy"
@@ -1030,29 +1033,46 @@
     "price": 0
    }
   ],
-  "useful": [
+  "fancy": [
    {
-    "label": "Minimus travel-size minis",
-    "url": "https://minimus.biz"
-   },
-   {
-    "label": "Burt's Bees lip balm",
-    "asin": "B01N2UBGQJ",
+    "label": "Designer perfume minis",
+    "search": "designer perfume miniature 5ml",
     "price": 0
    },
    {
-    "label": "Aquaphor lip repair",
-    "asin": "B004FHZKOA",
+    "label": "Mini nail polish",
+    "search": "mini nail polish bottles set",
     "price": 0
    },
    {
-    "label": "Mini hand creams",
-    "asin": "B0CJJHFDK8",
+    "label": "Charcoal peel-off mask packets",
+    "search": "charcoal peel off mask single packet",
     "price": 0
    },
    {
-    "label": "Tiger Balm",
-    "asin": "B08PL4BY5S",
+    "label": "Burt's Bees hand salve tin",
+    "search": "Burt's Bees hand salve 0.3 oz",
+    "price": 0
+   },
+   {
+    "label": "Minimus perfume minis",
+    "url": "https://minimus.biz/search?q=eau+de"
+   }
+  ],
+  "recovery": [
+   {
+    "label": "Travel ibuprofen packets",
+    "search": "ibuprofen travel packets",
+    "price": 0
+   },
+   {
+    "label": "Alka-Seltzer 2-tablet packets",
+    "search": "Alka-Seltzer original 2 tablet packets",
+    "price": 0
+   },
+   {
+    "label": "Tums rolls",
+    "search": "Tums extra strength roll",
     "price": 0
    },
    {
@@ -1061,8 +1081,35 @@
     "price": 0
    },
    {
-    "label": "Travel ibuprofen packets",
-    "search": "ibuprofen travel packets",
+    "label": "Listerine PocketMist",
+    "search": "Listerine PocketMist",
+    "price": 0
+   },
+   {
+    "label": "Listerine breath strips",
+    "search": "Listerine PocketPaks breath strips",
+    "price": 0
+   }
+  ],
+  "useful": [
+   {
+    "label": "Burt's Bees lip balm",
+    "asin": "B01N2UBGQJ",
+    "price": 0
+   },
+   {
+    "label": "Aquaphor lip repair stick",
+    "search": "Aquaphor lip repair stick 0.17 oz",
+    "price": 0
+   },
+   {
+    "label": "Mini hand creams (15 ml)",
+    "search": "mini hand cream 15ml",
+    "price": 0
+   },
+   {
+    "label": "Tiger Balm",
+    "asin": "B08PL4BY5S",
     "price": 0
    },
    {
@@ -1086,6 +1133,16 @@
     "price": 0
    },
    {
+    "label": "Keychain carabiner",
+    "search": "mini locking carabiner keychain",
+    "price": 0
+   },
+   {
+    "label": "Keychain screwdriver",
+    "search": "stubby screwdriver keychain",
+    "price": 0
+   },
+   {
     "label": "Purse hook",
     "search": "purse hook for table",
     "price": 0
@@ -1096,9 +1153,44 @@
     "price": 0
    },
    {
-    "label": "Tea bag sampler",
-    "asin": "B0DJ3CFNP3",
+    "label": "Mini hand warmers",
+    "search": "Heat Factory mini hand warmers",
     "price": 0
+   },
+   {
+    "label": "Minimus travel-size minis",
+    "url": "https://minimus.biz"
+   }
+  ],
+  "fun": [
+   {
+    "label": "Mini playing cards",
+    "search": "mini playing cards deck",
+    "price": 0
+   },
+   {
+    "label": "Metal jacks and ball",
+    "search": "metal jacks and ball set",
+    "price": 0
+   },
+   {
+    "label": "Singing rattlesnake eggs",
+    "search": "singing rattlesnake eggs magnets",
+    "price": 0
+   },
+   {
+    "label": "Poo-Pourri 10 mL",
+    "search": "Poo-Pourri 10 mL",
+    "price": 0
+   },
+   {
+    "label": "Paracord bracelet",
+    "search": "paracord bracelet",
+    "price": 0
+   },
+   {
+    "label": "Tiny metal red wagon",
+    "url": "https://minimus.biz/products/metal-mini-li-l-red-wagon"
    }
   ],
   "treats": [
@@ -1136,6 +1228,21 @@
     "label": "Peeps lip balm",
     "asin": "B084Z9QCN3",
     "price": 0
+   },
+   {
+    "label": "Jelly Belly mini packs",
+    "search": "Jelly Belly 0.35 oz bags",
+    "price": 0
+   },
+   {
+    "label": "Tapatio hot sauce packets",
+    "search": "Tapatio hot sauce packets",
+    "price": 0
+   },
+   {
+    "label": "Tea bag sampler",
+    "asin": "B0DJ3CFNP3",
+    "price": 0
    }
   ],
   "golden": [
@@ -1164,6 +1271,11 @@
    {
     "label": "Giant 6-inch eggs",
     "asin": "B0CSYJ1L4Z",
+    "price": 0
+   },
+   {
+    "label": "Butterbeer Jelly Belly, for giant eggs",
+    "search": "Jelly Belly Harry Potter Butterbeer 1 oz",
     "price": 0
    },
    {

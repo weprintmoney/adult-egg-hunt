@@ -193,7 +193,7 @@
     }
   },
   "eggs_heading": "What to put in the eggs",
-  "eggs_intro": "Most of this fits in a regular 3-inch plastic egg. Mix it up so every egg feels like a little win, and save the gold ones for basket tickets.",
+  "eggs_intro": "Everything here fits in a regular 3-inch plastic egg, which has about 2.8 by 2.1 inches of room inside. If something's longer than 2.7 inches on its longest side, save it for a giant egg. Mix it up so every egg feels like a little win, and save the gold ones for basket tickets.",
   "egg_groups": {
     "drinks": {
       "name": "Drinks",
@@ -203,13 +203,25 @@
       "name": "Money and luck",
       "text": "Scratch-offs folded once, cash ($1s, a few $5s, and one $20), or a slip that says \"you won\" something."
     },
+    "fancy": {
+      "name": "A little fancy",
+      "text": "Designer perfume minis are the egg people trade for. Take the bottle out of its box and it fits easily. Mini nail polish, a peel-off face mask packet, or a tin of Burt's Bees hand salve work too. Minimus carries perfume minis from about $7 if you want one or two splurge eggs."
+    },
+    "recovery": {
+      "name": "The morning after",
+      "text": "Travel Advil, Alka-Seltzer two-packs, a roll of Tums, breath spray or strips, and an electrolyte stick folded in thirds. If your party runs late, these are the eggs people thank you for the next day."
+    },
     "useful": {
       "name": "Useful little things",
-      "text": "Lip balm, mini Aquaphor, mini hand cream, Tiger Balm, an electrolyte stick, travel Advil, nail clippers, a tiny flashlight, a Swiss Army Classic, a tape-measure keychain, a purse hook, small claw clips, or tea bags. Minimus sells travel sizes of almost everything, so it's an easy place to stock up."
+      "text": "Lip balm, an Aquaphor lip stick (the squeeze tube is too long), a 15 ml hand cream, Tiger Balm, nail clippers, a tiny flashlight, a Swiss Army Classic, a keychain tape measure, carabiner or screwdriver, a purse hook, two or three small claw clips, or a mini hand warmer if Easter morning is cold. Minimus sells travel sizes of almost everything, so it's an easy place to stock up."
+    },
+    "fun": {
+      "name": "Something to play with",
+      "text": "A mini deck of cards, metal jacks, singing rattlesnake eggs (magnets that buzz when you toss them), a 10 mL Poo-Pourri for the laugh, a paracord bracelet, or a tiny metal wagon for someone's desk."
     },
     "treats": {
       "name": "Treats",
-      "text": "Lindor truffles, Hawaiian Host chocolate macadamias, Ghirardelli squares, honey straws, mini Tabasco, mini jam jars, or Peeps lip balm. Stuff that gets eaten or used up is always a good call."
+      "text": "Lindor truffles, Hawaiian Host chocolate macadamias, Ghirardelli squares, honey straws, mini Tabasco, mini jam jars, Peeps lip balm, small packs of Jelly Belly, hot sauce packets, or tea bags. Stuff that gets eaten or used up is always a good call."
     },
     "golden": {
       "name": "Golden eggs",
@@ -217,7 +229,7 @@
     },
     "supplies": {
       "name": "What to buy",
-      "text": "About 150 jumbo eggs, extra golden eggs, some 6-inch giant eggs, a roll of raffle tickets, bunny ears, the ring toss, and sacks for the race."
+      "text": "About 150 jumbo eggs, extra golden eggs, some 6-inch giant eggs, a roll of raffle tickets, bunny ears, the ring toss, and sacks for the race. Giant eggs take the bigger stuff: a canned cocktail, a 1 oz bag of Butterbeer jelly beans, or a 5-hour Energy."
     }
   },
   "flops_heading": "What not to bother with",
